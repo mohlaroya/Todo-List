@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo list app</title>
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center p-6">
+
+  <!-- Header -->
+  <header class="mb-6 text-center">
+    <h1 class="text-3xl font-bold text-blue-600">📝 Todo List</h1>
+
+  </header>
+
+  <!-- Create Todo Form -->
+  <form id="form-create" class="flex gap-2 mb-4 w-full max-w-md">
+    <input
+      type="text"
+      name="input-create"
+      placeholder="Enter new todo..."
+      class="flex-1 p-2 border rounded-md outline-none"
+    />
+    <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600">
+      Add
+    </button>
+  </form>
+
+  <!-- Message -->
+  <p id="message-create" class="text-red-500 mb-4"></p>
+
+  <!-- Todo List -->
+  <ul id="list-group-todo" class="w-full max-w-md space-y-2"></ul>
+
+  <!-- Edit Form (hidden by default) -->
+  <form id="form-edit" class="hidden flex gap-2 mt-4 w-full max-w-md">
+    <input
+      type="text"
+      name="input-edit"
+      placeholder="Edit todo..."
+      class="flex-1 p-2 border rounded-md outline-none"
+    />
+    <button type="submit" class="bg-green-500 text-white px-4 py-2 rounded-md hover:bg-green-600">
+      Save
+    </button>
+  </form>
+
+  <!-- Footer -->
+  <footer class="mt-10 text-gray-400 text-sm">
+    <p>Made with ❤️ by Mohi</p>
+    <div id="time" class="mt-2">
+      <span id="full-day"></span>
+      <span id="hour"></span>:<span id="minute"></span>:<span id="second"></span>
+    </div>
+  </footer>
+
+
+
+
+     
+    <script src="./node_modules/flowbite/dist/flowbite.min.js"></script>
+    <script src="./js/main.js" type="module"></script>
+</body>
+</html>
